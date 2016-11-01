@@ -2,8 +2,10 @@
 
 **Iain**  
 **Anthony**  
-* Profile Page  
+-  Profile Page  
+  
 **Craig**  
-* Restaraunt Menu Selection  
+-  Restaraunt Menu Selection  
+  
 **Ricky**  
 **Chris**  
