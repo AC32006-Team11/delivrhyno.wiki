@@ -1,7 +1,7 @@
 # What is everyone working on?  
 
 **Iain**  
--  About Us  
+-  ~~About Us~~  
   
 **Anthony**  
 -  Profile Page  
